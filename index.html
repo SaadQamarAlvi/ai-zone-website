@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI ZONE | Verified AI Tools & Subscriptions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+    <!-- Top Delivery Note Marquee Animation (30-Minute Delivery After Payment Verification) -->
+    <div class="delivery-ticker-bar">
+        <div class="ticker-track">
+            <div class="ticker-content">
+                <span>TOOL DELIVERY IN 30 MINUTES AFTER PAYMENT VERIFICATION</span>
+                <span>•</span>
+                <span>PAYMENT CHECKED BEFORE EVERY ORDER</span>
+                <span>•</span>
+                <span>REPLACEMENT OR REFUND IF THE TOOL DOES NOT WORK</span>
+                <span>•</span>
+                <span>DIRECT WHATSAPP SUPPORT</span>
+                <span>•</span>
+            </div>
+            <div class="ticker-content" aria-hidden="true">
+                <span>TOOL DELIVERY IN 30 MINUTES AFTER PAYMENT VERIFICATION</span>
+                <span>•</span>
+                <span>PAYMENT CHECKED BEFORE EVERY ORDER</span>
+                <span>•</span>
+                <span>REPLACEMENT OR REFUND IF THE TOOL DOES NOT WORK</span>
+                <span>•</span>
+                <span>DIRECT WHATSAPP SUPPORT</span>
+                <span>•</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header with AI ZONE Emblem + Wordmark Logo on Top -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#" class="brand-logo" aria-label="AI ZONE Home">
+                <svg class="brand-mark" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="2"/>
+                    <path d="M10.5 22L16 10L21.5 22" stroke="#d97706" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M12.5 18H19.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                    <circle cx="23.5" cy="9.5" r="2.2" fill="#d97706"/>
+                </svg>
+                <span class="brand-wordmark">AI <span>ZONE</span></span>
+            </a>
+            
+            <nav class="main-nav">
+                <a href="#video-editing">Video Editing</a>
+                <a href="#video-clipping">Video Maker & Clipping</a>
+                <a href="#voiceover">Voiceover Tools</a>
+                <a href="#seo-tools">SEO Tools</a>
+                <a href="#contact">Bank & WhatsApp</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="admin-nav-btn" id="openAdminBtn" title="Admin Panel">
+                    Admin Panel
+                </button>
+
+                <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Theme" title="Switch Dark / Light Mode">
+                    <span class="theme-icon" id="themeIcon">☀️</span>
+                    <span class="theme-label" id="themeLabel">Light</span>
+                </button>
+
+                <button class="cart-btn" id="openCartBtn" aria-label="Open Cart">
+                    Cart <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Top Attraction Drop & Countdown Strip -->
+    <div class="drop-spotlight-strip">
+        <div class="container drop-strip-inner">
+            <div class="drop-status-tag">
+                <span class="live-ping"></span>
+                <span>VERIFIED STORE • ACTIVE</span>
+            </div>
+            <div class="drop-rotating-headline" id="dropRotatingText">
+                ⚡ TOOL DELIVERY IN 30 MINUTES AFTER PAYMENT VERIFICATION
+            </div>
+            <div class="drop-timer-box">
+                <span class="timer-label">DAILY PRICE UPDATE IN:</span>
+                <span class="countdown-digits" id="dropCountdown">02h : 45m : 19s</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 1: Hero & Trust/Guarantee Highlights -->
+    <section class="hero-section">
+        <div class="container hero-content">
+            <div class="badge-pill">AI ZONE OFFICIAL STORE</div>
+            <h1 class="hero-title">CREATOR & SEO TOOLS AT <span>AI ZONE</span></h1>
+            <p class="hero-subtitle">Verified Video Editing, Video Clipping, AI Voiceover & SEO subscriptions with fast manual verification and replacement/refund protection.</p>
+            
+            <!-- Trust & Guarantee Cards -->
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <span class="trust-step">01</span>
+                    <div>
+                        <h4>30-Min Verified Delivery</h4>
+                        <p>Delivered within 30 minutes after payment verification.</p>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-step">02</span>
+                    <div>
+                        <h4>Payment Checked First</h4>
+                        <p>Every order payment is verified before tool dispatch.</p>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-step">03</span>
+                    <div>
+                        <h4>Replacement or Refund</h4>
+                        <p>Full replacement or refund if any tool does not work.</p>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-step">04</span>
+                    <div>
+                        <h4>WhatsApp Support</h4>
+                        <p>Direct human assistance on WhatsApp for every order.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Jump Category Pills -->
+            <div class="quick-filter-wrapper">
+                <p class="filter-label">FILTER BY TOOL CATEGORY</p>
+                <div class="filter-pills" id="categoryPills">
+                    <button class="pill-btn active" data-filter="all">All AI Tools</button>
+                    <button class="pill-btn" data-filter="video-editing">Video Editing</button>
+                    <button class="pill-btn" data-filter="video-clipping">Video Maker & Clipping</button>
+                    <button class="pill-btn" data-filter="voiceover">Voiceover Tools</button>
+                    <button class="pill-btn" data-filter="seo-tools">SEO Tools</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Sliding Animation of Tool Images -->
+    <section class="tools-slider-section">
+        <div class="section-header-center">
+            <span class="sub-tag">ACTIVE CATALOG</span>
+            <h2>FEATURED AI TOOLS</h2>
+        </div>
+        
+        <div class="logo-carousel-wrapper">
+            <div class="logo-carousel-track" id="toolsImageSlider">
+                <!-- Populated dynamically via js/app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Modular AI Tools Catalog -->
+    <main class="catalog-container" id="catalogSections">
+        
+        <section class="tool-category-section" id="video-editing" data-category="video-editing">
+            <div class="container">
+                <div class="category-header">
+                    <div>
+                        <span class="cat-badge">01 / CATEGORY</span>
+                        <h2>Video Editing Tools</h2>
+                        <p>Pro-grade AI video editors, auto-captions, background removers & 4K enhancers.</p>
+                    </div>
+                </div>
+                <div class="tools-grid" id="grid-video-editing"></div>
+            </div>
+        </section>
+
+        <section class="tool-category-section alt-bg" id="video-clipping" data-category="video-clipping">
+            <div class="container">
+                <div class="category-header">
+                    <div>
+                        <span class="cat-badge">02 / CATEGORY</span>
+                        <h2>Video Maker & Clipping Tools</h2>
+                        <p>Turn long videos and podcasts into short-form clips automatically.</p>
+                    </div>
+                </div>
+                <div class="tools-grid" id="grid-video-clipping"></div>
+            </div>
+        </section>
+
+        <section class="tool-category-section" id="voiceover" data-category="voiceover">
+            <div class="container">
+                <div class="category-header">
+                    <div>
+                        <span class="cat-badge">03 / CATEGORY</span>
+                        <h2>Voiceover & Audio Tools</h2>
+                        <p>Natural text-to-speech, voice cloning & clean studio narration.</p>
+                    </div>
+                </div>
+                <div class="tools-grid" id="grid-voiceover"></div>
+            </div>
+        </section>
+
+        <section class="tool-category-section alt-bg" id="seo-tools" data-category="seo-tools">
+            <div class="container">
+                <div class="category-header">
+                    <div>
+                        <span class="cat-badge">04 / CATEGORY</span>
+                        <h2>SEO & Ranking Tools</h2>
+                        <p>Keyword research, competitor traffic analysis & content optimization.</p>
+                    </div>
+                </div>
+                <div class="tools-grid" id="grid-seo-tools"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Secondary Marquee Banner -->
+    <div class="delivery-ticker-bar secondary-ticker">
+        <div class="ticker-track">
+            <div class="ticker-content">
+                <span>PAYMENT CHECKED BEFORE EVERY ORDER</span>
+                <span>•</span>
+                <span>DELIVERED IN 30 MINUTES AFTER VERIFICATION</span>
+                <span>•</span>
+                <span>REPLACEMENT OR REFUND GUARANTEE</span>
+                <span>•</span>
+                <span>PAYMENT CHECKED BEFORE EVERY ORDER</span>
+                <span>•</span>
+                <span>DELIVERED IN 30 MINUTES AFTER VERIFICATION</span>
+                <span>•</span>
+            </div>
+            <div class="ticker-content" aria-hidden="true">
+                <span>PAYMENT CHECKED BEFORE EVERY ORDER</span>
+                <span>•</span>
+                <span>DELIVERED IN 30 MINUTES AFTER VERIFICATION</span>
+                <span>•</span>
+                <span>REPLACEMENT OR REFUND GUARANTEE</span>
+                <span>•</span>
+                <span>PAYMENT CHECKED BEFORE EVERY ORDER</span>
+                <span>•</span>
+                <span>DELIVERED IN 30 MINUTES AFTER VERIFICATION</span>
+                <span>•</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 4: Contact, Bank Details & Payment Verification Flow -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-box">
+                <div class="contact-info">
+                    <span class="badge-pill">CONTACT & BANK DETAILS</span>
+                    <h2>PAYMENT & <span>WHATSAPP SUPPORT</span></h2>
+                    <p>Transfer payment to the official bank account below, then either upload your payment screenshot during checkout or send it directly on WhatsApp.</p>
+                    
+                    <div class="bank-details-card">
+                        <div class="bank-header">
+                            <h4>Official Bank Account Details</h4>
+                            <button class="copy-acc-btn" id="copyAccBtn" type="button">Copy Account No.</button>
+                        </div>
+                        <div class="bank-rows">
+                            <div class="bank-row">
+                                <span>Bank Name:</span>
+                                <strong id="displayBankName">[ADD BANK NAME]</strong>
+                            </div>
+                            <div class="bank-row">
+                                <span>Account Title:</span>
+                                <strong id="displayAccountTitle">[ADD ACCOUNT TITLE]</strong>
+                            </div>
+                            <div class="bank-row">
+                                <span>Account Number:</span>
+                                <strong id="displayAccountNumber">[ADD ACCOUNT NUMBER]</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-cards">
+                        <div class="c-card">
+                            <h4>WhatsApp Number</h4>
+                            <p>Send payment screenshot & get support</p>
+                            <a href="tel:+923000000000" class="contact-link" id="displayPhone">[ADD WHATSAPP NUMBER]</a>
+                        </div>
+
+                        <div class="c-card">
+                            <h4>WhatsApp Channel</h4>
+                            <p>Follow for daily price updates & alerts</p>
+                            <a href="https://whatsapp.com/channel/YOUR_CHANNEL_LINK" target="_blank" id="displayChannelLink" class="channel-btn">
+                                Follow WhatsApp Channel &rarr;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="delivery-guarantee-box">
+                    <div class="timer-badge">30 MIN DELIVERY</div>
+                    <h3>HOW PAYMENT & DELIVERY WORKS</h3>
+                    <ul class="steps-list">
+                        <li><strong>1. Pay to Bank Account:</strong> Transfer the exact total to the official bank details listed here.</li>
+                        <li><strong>2. Upload or Send Proof:</strong> Upload your payment screenshot in the checkout cart or send it on WhatsApp.</li>
+                        <li><strong>3. Admin Verifies & Delivers:</strong> Once payment is checked, your tool is delivered within 30 minutes.</li>
+                        <li><strong>4. Full Protection:</strong> Replacement or refund provided if the tool does not work.</li>
+                    </ul>
+                    <a href="https://wa.me/923000000000?text=Hi%20AI%20ZONE!%20Here%20is%20my%20payment%20screenshot." target="_blank" id="directWaBtn" class="whatsapp-cta-btn">
+                        Send Screenshot on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer with matching AI ZONE emblem + wordmark -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#" class="brand-logo footer-logo" aria-label="AI ZONE Home">
+                    <svg class="brand-mark" width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="2"/>
+                        <path d="M10.5 22L16 10L21.5 22" stroke="#d97706" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M12.5 18H19.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                        <circle cx="23.5" cy="9.5" r="2.2" fill="#d97706"/>
+                    </svg>
+                    <span class="brand-wordmark">AI <span>ZONE</span></span>
+                </a>
+                <p>Tool delivery in 30 minutes after payment verification • Replacement or refund guarantee.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AI ZONE. All rights reserved. Website structure updates managed by developer.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Slide-out Cart & Payment Screenshot Upload Drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Order Cart</h3>
+            <button class="close-cart" id="closeCartBtn">&times;</button>
+        </div>
+        <div class="cart-delivery-notice">
+            Delivered within <strong>30 minutes</strong> after payment verification.
+        </div>
+        
+        <div class="cart-items" id="cartItemsContainer">
+            <p class="empty-cart-msg">Your cart is currently empty.</p>
+        </div>
+
+        <div class="cart-checkout-form" id="cartCheckoutForm" style="display: none;">
+            <div class="mini-bank-box">
+                <div class="mini-bank-title">Pay to Bank Account:</div>
+                <div id="drawerBankInfo">[ADD BANK NAME] • [ADD ACCOUNT TITLE] • [ADD ACCOUNT NUMBER]</div>
+            </div>
+
+            <label class="form-label" for="customerName">Your Name / WhatsApp Number *</label>
+            <input type="text" id="customerName" class="form-input" placeholder="e.g. Ali - 03001234567" required>
+
+            <label class="form-label" for="paymentScreenshot">Upload Payment Screenshot (Optional if sending on WhatsApp)</label>
+            <input type="file" id="paymentScreenshot" class="form-file-input" accept="image/*">
+            <div id="screenshotPreviewBox" class="screenshot-preview" style="display:none;">
+                <img id="screenshotPreviewImg" src="" alt="Payment Proof Preview">
+                <span id="screenshotFileName"></span>
+            </div>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total Amount:</span>
+                <strong id="cartTotal">Rs. 0</strong>
+            </div>
+            <button class="submit-order-btn" id="submitOrderBtn">
+                Submit Order & Payment Proof
+            </button>
+            <button class="checkout-whatsapp-btn" id="checkoutWhatsAppBtn">
+                Or Send Order & Proof on WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- Admin Panel Modal -->
+    <div class="modal-overlay" id="adminModalOverlay">
+        <div class="admin-modal">
+            <div class="admin-modal-header">
+                <div>
+                    <span class="cat-badge">ADMIN DASHBOARD</span>
+                    <h3>AI ZONE — Store & Order Management</h3>
+                </div>
+                <button class="close-cart" id="closeAdminBtn">&times;</button>
+            </div>
+
+            <div class="admin-login-box" id="adminLoginBox">
+                <p>Enter the Admin Password to update daily prices, view buyer counts, and verify customer orders.</p>
+                <div class="login-row">
+                    <input type="password" id="adminPasswordInput" class="form-input" placeholder="Enter Admin Password (Default: admin123)">
+                    <button class="submit-order-btn" id="adminLoginSubmitBtn" style="width:auto; padding: 10px 22px;">Login</button>
+                </div>
+                <small class="hint-text">Default demo password: <strong>admin123</strong> (Changeable in <code>js/tools-data.js</code>)</small>
+            </div>
+
+            <div class="admin-workspace" id="adminWorkspace" style="display: none;">
+                <div class="admin-tabs">
+                    <button class="admin-tab active" data-tab="ordersTab">Manage Orders (<span id="pendingOrderBadge">0</span>)</button>
+                    <button class="admin-tab" data-tab="pricesTab">Daily Prices & Buyer Stats</button>
+                    <button class="admin-tab" data-tab="settingsTab">Bank & Contact Details</button>
+                </div>
+
+                <div class="admin-tab-content active" id="ordersTab">
+                    <div class="admin-section-top">
+                        <h4>Customer Orders & Payment Verification</h4>
+                        <span class="dev-lock-note">Payment checked before every order • 30-min delivery SLA</span>
+                    </div>
+                    <div class="orders-list" id="adminOrdersList"></div>
+                </div>
+
+                <div class="admin-tab-content" id="pricesTab" style="display: none;">
+                    <div class="admin-section-top">
+                        <h4>Update Daily Prices & Tool Sales Count</h4>
+                        <button class="submit-order-btn" id="savePricesBtn" style="width:auto; padding: 8px 18px;">Save Daily Prices</button>
+                    </div>
+                    <div class="admin-table-wrapper">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Tool Name</th>
+                                    <th>Category</th>
+                                    <th>People Bought</th>
+                                    <th>Old Price (Rs.)</th>
+                                    <th>Daily Price (Rs.)</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adminPricesTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="admin-tab-content" id="settingsTab" style="display: none;">
+                    <div class="admin-section-top">
+                        <h4>Update Contact & Bank Account Details</h4>
+                        <span class="dev-lock-note">Note: Website layout & code updates are done by the developer only.</span>
+                    </div>
+                    <div class="settings-form-grid">
+                        <div>
+                            <label class="form-label">WhatsApp Number (with country code, e.g. 923001234567)</label>
+                            <input type="text" id="editWhatsappNumber" class="form-input">
+                        </div>
+                        <div>
+                            <label class="form-label">Display Phone Number</label>
+                            <input type="text" id="editDisplayPhone" class="form-input">
+                        </div>
+                        <div>
+                            <label class="form-label">WhatsApp Channel Link</label>
+                            <input type="text" id="editWhatsappChannel" class="form-input">
+                        </div>
+                        <div>
+                            <label class="form-label">Bank Name</label>
+                            <input type="text" id="editBankName" class="form-input">
+                        </div>
+                        <div>
+                            <label class="form-label">Account Title</label>
+                            <input type="text" id="editAccountTitle" class="form-input">
+                        </div>
+                        <div>
+                            <label class="form-label">Account Number / IBAN</label>
+                            <input type="text" id="editAccountNumber" class="form-input">
+                        </div>
+                    </div>
+                    <button class="submit-order-btn" id="saveSettingsBtn" style="margin-top: 16px;">Save Bank & Contact Info</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Sticky WhatsApp Support Button -->
+    <a href="https://wa.me/923000000000?text=Hi%20AI%20ZONE!%20I%20need%20support." target="_blank" id="floatingWaBtn" class="floating-whatsapp">
+        <span class="wa-dot"></span> WhatsApp Support
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/tools-data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
